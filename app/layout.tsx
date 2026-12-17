@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Oswald, Source_Sans_3 } from "next/font/google";
 import "./globals.css";
 import { Providers } from "@/app/providers";
+import { MetaPixel } from "@/components/analytics/meta-pixel";
 
 const fontSans = Source_Sans_3({
   subsets: ["latin"],
@@ -67,6 +68,7 @@ export default function RootLayout({
   return (
     <html lang="es" className={`${fontSans.variable} ${fontHeading.variable}`}>
       <body>
+        <MetaPixel />
         <Providers>{children}</Providers>
       </body>
     </html>
